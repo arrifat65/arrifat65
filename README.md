@@ -1,4 +1,4 @@
-## Hi, I'm AR Rifat 👋
+## Hi, I'm Abidur Rahman Rifat 👋
 I'm a Web Designer & WordPress Developer from Bangladesh, specializing in Elementor and E-commerce websites. I create responsive, user-friendly websites that help businesses grow online.
 
 ## 🔧 Skills
@@ -8,12 +8,10 @@ I'm a Web Designer & WordPress Developer from Bangladesh, specializing in Elemen
 - HTML, CSS, JavaScript
 - Responsive Web Design
 - UI/UX Design Basics
-
-## 🌐 Portfolio
-Here are some of my projects:
-- [E-commerce Website Example](#)  
-- [Portfolio Website Example](#)  
-- [Landing Page Example](#)  
+- Adobe Photoshop: Created 100+ design projects.
+- Microsoft Office: Proficient in MS Word and Excel.
+  
+ 
 
 *(Replace `#` with your live project links)*
 
@@ -24,7 +22,7 @@ Here are some of my projects:
 - Basic SEO & Performance Optimization
 
 ## 📫 Contact Me
-- Email: your-email@example.com
+- Email: abidurrahmanrifat659@gmail.com
 - LinkedIn: [AR Rifat](https://www.linkedin.com/in/ar-rifat659/)
 
 ## ⚡ Fun Fact
